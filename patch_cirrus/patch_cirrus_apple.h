@@ -1056,7 +1056,7 @@ static void cs_8409_apple_call_jack_callback(struct hda_codec *codec, unsigned i
 #endif
                 if (gated) {
                         for (cb = gated->callback; cb; cb = cb->next) {
-				cb->jack = jack;
+				cb->jack = gated;
 				cb->unsol_res = res;
                                 cb->func(codec, cb);
 			}
